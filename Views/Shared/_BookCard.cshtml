@@ -1,0 +1,11 @@
+@model BookCatalog.Models.Book
+@* This is a reusable component which is used to display book information in a card. *@
+@* AJAX: Asynchronous JavaScript and XML - partial page update *@
+<div class="card mb-3">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Title</h5>
+        <p class="card-text">Author: @Model.Author</p>
+        <p class="card-text">Genre: @Model.Genre</p>
+        <p class="card-text">Published Date: @Model.PublishedDate.ToShortDateString()</p>
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+        <a asp-action="Delete" asp-route="@Model.Id" class="btn btn-dander">Delete</a>

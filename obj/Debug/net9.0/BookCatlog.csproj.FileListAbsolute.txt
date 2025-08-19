@@ -1,0 +1,8 @@
+D:\Wipro_Practice\Day27\BookCatlog\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Wipro_Practice\Day27\BookCatlog\obj\Debug\net9.0\BookCatlog.GeneratedMSBuildEditorConfig.editorconfig
+D:\Wipro_Practice\Day27\BookCatlog\obj\Debug\net9.0\BookCatlog.AssemblyInfoInputs.cache
+D:\Wipro_Practice\Day27\BookCatlog\obj\Debug\net9.0\BookCatlog.AssemblyInfo.cs
+D:\Wipro_Practice\Day27\BookCatlog\obj\Debug\net9.0\BookCatlog.csproj.CoreCompileInputs.cache
+D:\Wipro_Practice\Day27\BookCatlog\obj\Debug\net9.0\BookCatlog.MvcApplicationPartsAssemblyInfo.cache
+D:\Wipro_Practice\Day27\BookCatlog\obj\Debug\net9.0\BookCatlog.RazorAssemblyInfo.cache
+D:\Wipro_Practice\Day27\BookCatlog\obj\Debug\net9.0\BookCatlog.RazorAssemblyInfo.cs
